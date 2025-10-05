@@ -1,0 +1,7 @@
+C:\Users\FC Technologies\Documents\Visual Studio 2022\ReversingString\ReversingString\bin\Debug\ReversingString.exe.config
+C:\Users\FC Technologies\Documents\Visual Studio 2022\ReversingString\ReversingString\bin\Debug\ReversingString.exe
+C:\Users\FC Technologies\Documents\Visual Studio 2022\ReversingString\ReversingString\bin\Debug\ReversingString.pdb
+C:\Users\FC Technologies\Documents\Visual Studio 2022\ReversingString\ReversingString\obj\Debug\ReversingString.csproj.AssemblyReference.cache
+C:\Users\FC Technologies\Documents\Visual Studio 2022\ReversingString\ReversingString\obj\Debug\ReversingString.csproj.CoreCompileInputs.cache
+C:\Users\FC Technologies\Documents\Visual Studio 2022\ReversingString\ReversingString\obj\Debug\ReversingString.exe
+C:\Users\FC Technologies\Documents\Visual Studio 2022\ReversingString\ReversingString\obj\Debug\ReversingString.pdb
